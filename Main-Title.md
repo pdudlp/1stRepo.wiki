@@ -14,3 +14,5 @@ Welcome to the 1stRepo wiki!
 
 | "col1" this is the name of col1 | col 2 | and col3 | NEW*col4
 --- | --- | --- | ---
+| text | text2 | text 3 | text 4 |
+| "col1" this is the name of col1 | col 2 | and col3 | NEW*col4 |
