@@ -1,9 +1,11 @@
-![1st Picture of a Bird](https://github.com/pdudlp/1stRepo/blob/main/rufous-5111260_640.jpg)Welcome to the 1stRepo wiki!
+Welcome to the 1stRepo wiki!
 
 # Title 
 ## Subtitle
 
 [This is a link (to Google)](https://www.google.com)
+
+![1st Picture of a Bird](https://github.com/pdudlp/1stRepo/blob/main/rufous-5111260_640.jpg)
 
 | col1 | col2 | col3 |
 --- | --- | ---
