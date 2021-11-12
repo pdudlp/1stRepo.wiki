@@ -2,7 +2,7 @@
 
 ## Summary 
 
-Features and how to use them, this is what you will find in this section.
+Features of a wrench and how to use it properly, this is what you will find in this section.
 
 ## Features are 
 
@@ -12,4 +12,4 @@ The App will do for you:
 
 ## Example 
 
-_Look here (link)._ 
+want to know more about wrenches? just follow this [link to youtube](https://www.youtube.com/watch?v=eRfTZpEmnys). 
