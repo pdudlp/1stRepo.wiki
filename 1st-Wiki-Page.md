@@ -1,10 +1,10 @@
 Say hi to 1stRepo wiki!
 
 # TOC (tabel of cotents)
-1 [Title](#Title)
-2 [Subtitle](#Subtitle)
-3 [Pic of a bird](#Picture)
-4 [Embedded Video](#Embedded_video)
+1 [Title](#Title) <br>
+2 [Subtitle](#Subtitle) <br>
+3 [Pic of a bird](#Picture) <br>
+4 [Embedded Video](#Embedded_video) <br>
 5 [Contact](#Mail)
 
 
