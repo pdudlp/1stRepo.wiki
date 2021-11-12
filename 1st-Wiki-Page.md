@@ -39,4 +39,4 @@ Say hi to 1stRepo wiki!
 </div>
 
 ## Mail
-[Mail to pdudlp](mailto:philduck@gmx.de)
+[Mail to pdudlp](mailto:random emailaddress)
