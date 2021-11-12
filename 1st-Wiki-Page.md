@@ -1,6 +1,6 @@
 Say hi to 1stRepo wiki!
 
-# TOC (tabel of cotents)
+# TOC (table of contents)
 1 [Title](#Title) <br>
 2 [Subtitle](#Subtitle) <br>
 3 [Pic of a bird](#Picture) <br>
