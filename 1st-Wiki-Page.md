@@ -1,13 +1,17 @@
-Welcome to the 1stRepo wiki!
+Say hi to 1stRepo wiki!
 
-Welcome to the 1stRepo wiki!
+# TOC (tabel of cotents)
+1 [Title](#Title)
+2 [Subtitle](#Subtitle)
+3 [Pic of a bird](#Picture)
+4 [Embedded Video](#Embedded_video)
+5 [Contact](#Mail)
+
 
 # Title 
 ## Subtitle
 
 [This is a link (to Google)](https://www.google.com)
-
-![1st Picture of a Bird](https://github.com/pdudlp/1stRepo/blob/main/rufous-5111260_640.jpg)
 
 | col1 | col2 | col3 |
 --- | --- | ---
@@ -24,5 +28,15 @@ Welcome to the 1stRepo wiki!
 | "col1" this is the name of col1 | col 2 col 2 col 2 col 2 col 2 | and col3 | NEW*col4 |
 | "col1" this is the name of col1  col 2 col 2 col 2 col 2 col 2 |  | and col3 | NEW*col4 |
 
+## Picture
+![1st Picture of a Bird](https://github.com/pdudlp/1stRepo/blob/main/rufous-5111260_640.jpg)
 
+## Embedded_video
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
+## Mail
+[Mail to pdudlp](mailto:philduck@gmx.de)
